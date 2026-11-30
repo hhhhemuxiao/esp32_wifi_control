@@ -1,0 +1,2 @@
+source C:/Users/WongZhi/Desktop/esp32_wifi_connect/build/bootloader/gdbinit/symbols
+source C:/Users/WongZhi/Desktop/esp32_wifi_connect/build/bootloader/gdbinit/connect

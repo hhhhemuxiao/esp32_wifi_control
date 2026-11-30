@@ -1,0 +1,3 @@
+# ESP-IDF 工程配置默认值
+# 增大主任务栈，因为本工程同时要跑 WiFi、HTTP Server、DNS 任务
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192

@@ -1,0 +1,14 @@
+# 忽略 ESP-IDF 编译生成的文件夹
+build/
+build_legacy_backup/
+
+# 忽略自动下载的组件
+managed_components/
+
+# 忽略本地配置和日志文件
+sdkconfig
+sdkconfig.old
+idf_build.log
+
+# 忽略 VS Code 的本地配置
+.vscode/
