@@ -1,7 +1,0 @@
-"-specs=C:/Users/WongZhi/Desktop/esp32_wifi_connect/build/specs/picolibc.specs"
--mlongcalls
--fno-builtin-memcpy
--fno-builtin-memset
--fno-builtin-bzero
-"-specs=C:/Users/WongZhi/Desktop/esp32_wifi_control/build/specs/picolibc.specs"
--fno-rtti
